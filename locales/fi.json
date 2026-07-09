@@ -1,0 +1,13 @@
+{
+    "closest": "Lähimmät",
+    "closest_atm": "Lähin pankkiautomaatti",
+    "closest_clothing": "Lähin vaatekauppa",
+    "closest_247": "Lähin 24/7",
+    "closest_gas": "Lähin huoltoasema",
+    "notify_title": "Sijainnit",
+    "not_found": "Sijaintia ei löytynyt.",
+    "waypoint_atm": "Reittipiste asetettu lähimmälle pankkiautomaatille.",
+    "waypoint_clothing": "Reittipiste asetettu lähimpään vaatekauppaan.",
+    "waypoint_247": "Reittipiste asetettu lähimpään 24/7-kauppaan.",
+    "waypoint_gas": "Reittipiste asetettu lähimmälle huoltoasemalle."
+}
